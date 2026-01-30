@@ -5,7 +5,7 @@ df = pd.read_csv("data/output/clean_nrl_player.csv")
 df = df.sort_values("player_position")
 
 # Set up data
-stat = "weighted score between "
+stat = "weighted score"
 num_players = len(df)
 player_names = df["full_name"]
 player_prices = df["price"]

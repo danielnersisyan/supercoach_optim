@@ -22,4 +22,4 @@ stat.name = "stat"
 
 # join back
 trimmed_df = df[required_cols].join(stat)
-trimmed_df.to_csv("data/output/clean_nrl_player.csv")
+trimmed_df.to_csv("data/output/clean_nrl_player.csv", index=False)
